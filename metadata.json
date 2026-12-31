@@ -1,0 +1,6 @@
+{
+  "name": "AI Motor Health Monitor",
+  "description": "AI-Based Motor Health Monitoring and Early Fault Prediction dashboard with ESP32 IoT integration, Python Flask REST API, SQLite database, and Random Forest ML model.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
