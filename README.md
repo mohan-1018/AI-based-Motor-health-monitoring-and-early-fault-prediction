@@ -3,6 +3,7 @@
 An end-to-end **IoT + Machine Learning** predictive maintenance system that monitors DC motor vibration, temperature, humidity, and speed in real time using an **ESP32**, classifies motor health (**Healthy / Warning / Fault**), renders a **2D Digital Twin Web Dashboard**, and triggers an autonomous **hardware safety cutoff & buzzer alarm** before failure occurs.
 
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
+![License: MIT](https://img.shields.io/badge/License-MIT-10B981?logo=opensourceinitiative&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-Arduino_C%2B%2B-00979D?logo=arduino&logoColor=white)
